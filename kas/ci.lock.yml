@@ -3,10 +3,10 @@ header:
 overrides:
   repos:
     bitbake:
-      commit: 1763256342ae4d7f8028e8222400c6fc8c24d4a3
+      commit: d9773f7a91b09d5ebe04549d300d0937bc626aff
     oe-core:
-      commit: fa83da7da277a641c3a997d3da26041fa46d48ab
+      commit: 752f65ac2a0dace2466feed9e55b919f9addfc46
     meta-yocto:
-      commit: 82013b83db7ba41da07694e201a7c43f561a9e00
+      commit: b7d7bec28cbfd0de0ab3563480d2b625d21db65b
     meta-openembedded:
-      commit: 53276e6882048b990201b3c230e0b1fd0b8311b6
+      commit: 052da927fc408254b079e634b49c57c501149d50
