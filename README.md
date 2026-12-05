@@ -42,6 +42,11 @@ Add the layer to your build:
 bitbake-layers add-layer /path/to/meta-zenoh/meta-zenoh
 ```
 
+Since the garburn series (new bitbake layer format), the layer is named `meta-zenoh`
+instead of `zenoh-layer`. Layers that depend on it must use `LAYERDEPENDS = "meta-zenoh"`,
+and `dynamic-recipes/meta-zenoh` for bbappends. Branches up to `wrynose` keep
+`zenoh-layer`.
+
 Then add the packages you need to your image, for instance:
 
 ```bash
