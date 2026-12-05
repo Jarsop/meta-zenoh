@@ -22,7 +22,7 @@ Use the branch named after your Yocto release.
 
 | Branch | Yocto release | Rust for the Rust recipes |
 |--------|---------------|---------------------------|
-| `master` | `master` (`blacksail`) | from oe-core |
+| `master` | `master` (`garburn`) | from oe-core |
 | `wrynose` | `wrynose` | from oe-core |
 | `walnascar` | `walnascar` | from [meta-rust](https://github.com/meta-rust/meta-rust) (`master` branch), see [Rust version](#rust-version) |
 | `scarthgap` | `scarthgap` (LTS) | from meta-rust, see [Rust version](#rust-version) |
@@ -50,15 +50,17 @@ IMAGE_INSTALL:append = " zenoh zenoh-c python3-eclipse-zenoh"
 
 ### Zenoh version
 
-One variable selects the version of all five recipes. It defaults to the latest release
-the layer carries:
+One variable, set in `local.conf` or your distro configuration, selects the version of
+all five recipes. It defaults to the latest release the layer carries:
 
 ```bash
 ZENOH_VERSION = "1.10.2"
 ```
 
 The layer keeps older versions, from 1.2.1 for the C, C++ and router recipes and from
-1.7.2 for the Python one. The recipe directories list them.
+1.7.2 for the Python one. The recipe directories list them. A recipe that has no
+`ZENOH_VERSION` falls back to its latest version, without a warning. A
+`PREFERRED_VERSION_<recipe>` set in `local.conf` takes precedence over `ZENOH_VERSION`.
 
 ### Rust version
 
