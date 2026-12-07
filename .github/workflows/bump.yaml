@@ -31,7 +31,7 @@ defaults:
 
 env:
   TOOLS_REPOSITORY: Jarsop/meta-zenoh-tools
-  TOOLS_REF: 7eb85ec145a0e787356fccfb782b433cdf293e48  # v0.4.0
+  TOOLS_REF: f1b4a1448475a53b288eccc2eecb7cbe7181e903  # v0.5.0
   UV_VERSION: "0.7.7"  # the version the tool's uv.lock is written with
 
 jobs:
